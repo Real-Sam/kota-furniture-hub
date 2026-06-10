@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Kota Furniture Shop",
+  "description": "A modern and clean single-page website for Kota\u0027s Furniture Market showcasing living room, bedroom, and dining furniture with WhatsApp integration and Google Maps.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
